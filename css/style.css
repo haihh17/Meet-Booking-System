@@ -1869,7 +1869,6 @@ body {
 
 .header .subtitle::after {
   content: "ANY QUESTION?\A ASK ME NOW!";
-  white-space: pre-line;
   display: block;
   margin-top: 80px;
   white-space: pre;
