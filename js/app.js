@@ -307,7 +307,7 @@ function renderMonths() {
 
     button.type = 'button';
     button.className = 'option';
-    button.textContent = `${MONTHS[month - 1]} ${year}`;
+    button.textContent = MONTHS[month - 1];
 
     button.addEventListener('click', () => {
       selectedMonth = monthKey;
